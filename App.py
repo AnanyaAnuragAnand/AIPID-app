@@ -4,7 +4,7 @@ st.set_page_config(
     page_title="AIPID: Your Gateway to Anti-Inflammatory Peptide Discovery",
     page_icon="🧬",
     layout="centered",
-    initial_sidebar_state="expanded"
+    initial_sidebar_state="expanded",
     menu_items={
         "Get Help": None,
         "Report a Bug": None,
