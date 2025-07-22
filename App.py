@@ -1,6 +1,15 @@
 import streamlit as st
 
 st.set_page_config(
+    page_title="AIPID - AMPs Discovery",
+    menu_items={
+        'Get Help': None,
+        'Report a Bug': None,
+        'About': "Developed by Ananya Anurag Anand\nVersion 1.0"
+    }
+)
+
+st.set_page_config(
     page_title="AIPID: Your Gateway to Anti-Inflammatory Peptide Discovery",
     page_icon="🧬",
     layout="centered",
