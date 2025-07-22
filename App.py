@@ -1,5 +1,16 @@
 import streamlit as st
 
+import streamlit as st
+
+st.set_page_config(
+    page_title="AIPID - Antimicrobial Peptide Discovery",
+    menu_items={
+        "Get Help": None,
+        "Report a Bug": None
+    }
+)
+
+
 st.set_page_config(
     page_title="AIPID: Your Gateway to Anti-Inflammatory Peptide Discovery",
     page_icon="🧬",
