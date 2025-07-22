@@ -49,8 +49,8 @@ st.markdown("""
         and predict novel anti-inflammatory sequences using cutting-edge machine learning.
     </p>
     <p>
-        Powered by <b>AIPID's MAD-ML model</b>, a Random Forest-based engine trained on 
-        motif-filtered, biologically relevant peptides using descriptors from <b>Biopython</b> and <b>Propy3</b>.
+        Powered by <b>AIPID's MAD-ML model</b> trained on 
+        motif-filtered, biologically relevant peptides.
     </p>
     <p>
         Enter a peptide sequence below to get started (minimum <b>10 amino acids</b>).
