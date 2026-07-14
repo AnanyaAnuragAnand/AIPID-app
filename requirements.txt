@@ -6,6 +6,5 @@ pandas
 numpy
 openpyxl
 altair
-setuptools
-
+setuptools<81
 
