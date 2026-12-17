@@ -1,10 +1,9 @@
 streamlit
-scikit-learn
+scikit-learn==1.6.1
 biopython
 propy3
 pandas
-numpy
+numpy>=2,<2.3
 openpyxl
 altair
 setuptools<81
-
